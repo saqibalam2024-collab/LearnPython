@@ -37,3 +37,12 @@ for item in list1:
 # we can use the enumerate function to get the index of the item in the list and to get a tuple 
 for index, item in enumerate(list1):
     print(index, item) # this will print 0 1, 1 2, 2 3 
+# everything in python is a funtion
+nu.append(4) # this will add 4 to the end of the list
+# the append funtion adds things to the end of a list
+# the insert funtion requirest a index then a value to replace it with
+nu.insert(0,"Hi")
+print(nu[0]) # this will print "Hi"
+# the pop funtion removes the last item in the list or if you give it an index it will remove that item from the list
+nu.pop(3) # this will remove the 3rd item in the list
+print(nu) # this will print [Hi, 1, 2, 4]
