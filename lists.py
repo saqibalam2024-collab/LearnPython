@@ -37,4 +37,3 @@ for item in list1:
 # we can use the enumerate function to get the index of the item in the list and to get a tuple 
 for index, item in enumerate(list1):
     print(index, item) # this will print 0 1, 1 2, 2 3 
-# for review in a list if you use parenthesis instead of square brackets you will get a tuple instead of a list
