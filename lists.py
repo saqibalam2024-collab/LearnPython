@@ -49,3 +49,10 @@ print(nu) # this will print [Hi, 1, 2, 4]
 # we can use the index fun to find the index of an item
 print(nu.index(2)) # this will print 2 because 2 is at index 2
 print(nu.index("Hi")) # we can find index of "Hi" by passing a string inside of the index
+# the in operator checks to see if the value is in the list
+print(2 in nu) # this will print True
+print("Hi" in nu) # this will print True
+if 2 in nu:
+    print("2 is in nu")
+else:
+    print("2 not in nu")
