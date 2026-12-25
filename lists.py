@@ -46,3 +46,5 @@ print(nu[0]) # this will print "Hi"
 # the pop funtion removes the last item in the list or if you give it an index it will remove that item from the list
 nu.pop(3) # this will remove the 3rd item in the list
 print(nu) # this will print [Hi, 1, 2, 4]
+# we can use the index fun to find the index of an item
+print(nu.index(2)) # this will print 2 because 2 is at index 2
