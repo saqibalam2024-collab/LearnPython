@@ -56,3 +56,5 @@ if 2 in nu:
     print("2 is in nu")
 else:
     print("2 not in nu")
+# the .count fun counts how many times an item appears
+print(nu.count(2)) # this will print 1 because 2 appears once
