@@ -48,3 +48,4 @@ nu.pop(3) # this will remove the 3rd item in the list
 print(nu) # this will print [Hi, 1, 2, 4]
 # we can use the index fun to find the index of an item
 print(nu.index(2)) # this will print 2 because 2 is at index 2
+print(nu.index("Hi")) # we can find index of "Hi" by passing a string inside of the index
