@@ -58,3 +58,7 @@ else:
     print("2 not in nu")
 # the .count fun counts how many times an item appears
 print(nu.count(2)) # this will print 1 because 2 appears once
+# the .sort funtion sorts the numbers from least to greatest
+testnu=[31,24,56,12]
+testnu.sort()
+print(testnu)
