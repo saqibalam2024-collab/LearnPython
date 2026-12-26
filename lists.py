@@ -62,3 +62,5 @@ print(nu.count(2)) # this will print 1 because 2 appears once
 testnu=[31,24,56,12]
 testnu.sort()
 print(testnu)
+# we can use the sorted funtion no . but sorted to create a new temp list that has them sorted
+print(sorted(testnu))# we have to put it as print() then sorted because sorted creates a temp list
