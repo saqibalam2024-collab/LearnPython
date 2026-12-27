@@ -64,3 +64,17 @@ testnu.sort()
 print(testnu)
 # we can use the sorted funtion no . but sorted to create a new temp list that has them sorted
 print(sorted(testnu))# we have to put it as print() then sorted because sorted creates a temp list
+# if we have multiple items in a list and we need to sort this we can do this (it doesnt work)
+multipleitems = [
+    ("Product 1", 10),
+    ("Product2", 9),
+    ("Product3", 12),
+]
+multipleitems.sort()
+#print(multipleitems) # there is an error because python doesn't know how to sort it and we made it a text so we don't get a error
+# in situations like this we can define a funtion to fix it
+def sort_item(multipleitems):
+    return multipleitems[1]
+
+multipleitems.sort(key=sort_item) # we need the key so that python knows that it is a keyword argument and there is no parentheses in sort_items
+print(multipleitems)
