@@ -78,3 +78,7 @@ def sort_item(multipleitems):
 
 multipleitems.sort(key=sort_item) # we need the key so that python knows that it is a keyword argument and there is no parentheses in sort_items
 print(multipleitems)
+# we can use a lambda function instead of defining a separate function
+# the thing is that we skip the funtion and instide multipleitems.sort(key=lambda parameters:expression)
+multipleitems.sort(key=lambda multipleitems: multipleitems[1])
+print(multipleitems)
