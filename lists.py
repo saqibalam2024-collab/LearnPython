@@ -82,3 +82,20 @@ print(multipleitems)
 # the thing is that we skip the funtion and instide multipleitems.sort(key=lambda parameters:expression)
 multipleitems.sort(key=lambda multipleitems: multipleitems[1])
 print(multipleitems)
+
+
+
+mitems = [
+    ("Product1", 10),
+    ("Product2", 9),
+    ("Product3", 12),
+]
+prices = []
+
+for item in mitems:
+    prices.append(item[1])
+print(prices) # this will return the list of prices
+# instead of creating a a loop that appends each price we can use the map funtion
+x=map(lambda mitem: mitems[1], mitems) # this will do the same thing but more efficiently do the same thing
+for mitem in x:
+    print(mitem)
