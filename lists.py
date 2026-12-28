@@ -99,4 +99,8 @@ print(prices) # this will return the list of prices
 x=map(lambda mitem: mitems[1], mitems) # this will do the same thing but more efficiently do the same thing
 for mitem in x:
     print(list(mitem))
-
+items = [
+    ("Product1", 10)
+    ("Product2", 9)
+    ("Product3", 12)
+]
