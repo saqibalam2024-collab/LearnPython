@@ -98,4 +98,5 @@ print(prices) # this will return the list of prices
 # instead of creating a a loop that appends each price we can use the map funtion
 x=map(lambda mitem: mitems[1], mitems) # this will do the same thing but more efficiently do the same thing
 for mitem in x:
-    print(mitem)
+    print(list(mitem))
+
