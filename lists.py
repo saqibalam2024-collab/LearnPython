@@ -100,11 +100,12 @@ x=map(lambda mitem: mitems[1], mitems) # this will do the same thing but more ef
 for mitem in x:
     print(list(mitem))
 items = [
-    ("Product1", 10)
-    ("Product2", 9)
-    ("Product3", 12)
+    ("Product1", 10),
+    ("Product2", 9),
+    ("Product3", 12),
 ]
 
 
 # we can use the filter funtion to filter items that are above 10 dollars
-filter(lambda item: item[1] >= 10, items) # first argument is lambda to acually show a lambda funtion which does something and that is item with colon and item[1] shows that you want all the values of the second thing which is the price then if it is >= 10 we will return it and put items list so that it knows that it is going to search teh items list
+x = filter(lambda item: item[1] >= 10, items) # first argument is lambda to acually show a lambda funtion which does something and that is item with colon and item[1] shows that you want all the values of the second thing which is the price then if it is >= 10 we will return it and put items list so that it knows that it is going to search teh items list
+print(list(x))
