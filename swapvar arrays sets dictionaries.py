@@ -11,7 +11,12 @@ print("y",y)
 
 # We can do the same exact thing in 1 line of code withought a third or temp variable
 x,y=y,x # side note this is a tuple swap
-# what really happens is that x,y=(11,10) we don't need parenthesis because it's a tuple
+# what really happens is that x,y=(11,10) we don't need parenthesis because it's a tuple (we are unpacking it)
 print("x",x)
 print("y",y) 
 # it does the same exact thing with 1 line of code and withought a 3rd variable
+
+
+# arrays are good when we use large amounts of data that uses a lot of memory we replace lists with this only when we have long list
+# we must first import it
+from array import array
