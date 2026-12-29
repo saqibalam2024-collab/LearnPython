@@ -8,3 +8,6 @@ print(my_tuple)
 my_list = [1,2,3,4,5]
 my_tuple2 = tuple(my_list)
 print(my_tuple2)
+# side note anything that is iterable can be converted to a tuple like strings
+# similar to lists we can get a range or specific items 
+print(my_tuple2[2:5])
