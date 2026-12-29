@@ -11,3 +11,12 @@ print(list(zip(list1, list2))) # combines lists into tuples we must convert to l
 print(list(zip("abc", "123")))
 
 # when we stack something what ever goes in first comes out last and what goes last comes out first just like stacking something in real life
+browingsession = []
+browingsession.append(1)
+browingsession.append(2)
+browingsession.append(3)
+print(browingsession) # this will give [1,2,3] 
+
+# we can remove the last thing like a satck teh last thing that went in by usint the .pop funion
+browingsession.pop()
+print(browingsession)
