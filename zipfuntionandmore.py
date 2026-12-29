@@ -27,3 +27,9 @@ if not browingsession:
 else:
     print("not empty")
 
+# in python there is also stuff like a queue which also resembles a real waitlist with the first in first out rule
+# while the pop funtion and stacks removve items from teh end when we use a queue we remove from the front
+# when we have a lot of items in a queue we remove from the front it can use a lot of time and memory so we use deque from collections
+# first we need to get deque
+from collections import deque
+queue = deque([])
