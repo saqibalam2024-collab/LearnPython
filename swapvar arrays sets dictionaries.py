@@ -28,6 +28,10 @@ print(arr)
 
 
 # sets are good for unique items or a collection without duplicates
-numbers={1,1,2,3}
+numbers={1,1,2,3,4}
 uniques = set(numbers)
 print("sets is",uniques,"and it has no duplicates")
+
+first = set(numbers)
+second = {1,5}
+print(first|second) # this is a union of sets which combines them in order with no duplicates
