@@ -39,3 +39,5 @@ print(first|second) # this is a union of sets which combines them in order with 
 print(first&second)
 # tge - sign does the opposite and shows items only in first set that are not in the secon set
 print(first-second) 
+# the symmetric difference shows items in either set but not both (we use the ^ operator)
+print(first^second)
