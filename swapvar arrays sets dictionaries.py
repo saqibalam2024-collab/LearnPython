@@ -41,3 +41,4 @@ print(first&second)
 print(first-second) 
 # the symmetric difference shows items in either set but not both (we use the ^ operator)
 print(first^second)
+# Side Note: sets do not support indexing so we can't access items by position
