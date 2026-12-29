@@ -25,3 +25,9 @@ arr=array('i',[1,2,3])
 arr.append(4)
 print(arr)
 # side note can only have one type of data in an array such as integers and the type code determines it
+
+
+# sets are good for unique items or a collection without duplicates
+numbers={1,1,2,3}
+uniques = set(numbers)
+print("sets is",uniques,"and it has no duplicates")
