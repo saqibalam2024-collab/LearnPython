@@ -110,7 +110,7 @@ items = [
 x = filter(lambda item: item[1] >= 10, items) # first argument is lambda to acually show a lambda funtion which does something and that is item with colon and item[1] shows that you want all the values of the second thing which is the price then if it is >= 10 we will return it and put items list so that it knows that it is going to search teh items list
 print(list(x))
 
-# with list comprehension we have square brackets that has [comprehension item then for item in list]
+# with list comprehension we have square brackets that has [expressions item then for item in list]
 prices = [item[1] for item in items] # it prints all prices because it goes through each item, finds the price which is item 1 then does the iterable item in items
 print(prices)
 # it is better because we don't have colons and loops and messy stuff
