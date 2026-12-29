@@ -17,6 +17,13 @@ browingsession.append(2)
 browingsession.append(3)
 print(browingsession) # this will give [1,2,3] 
 
-# we can remove the last thing like a satck teh last thing that went in by usint the .pop funion
+# we can remove the last thing like a satck the last thing that went in by usint the .pop funion
 browingsession.pop()
 print(browingsession)
+
+# to check if a stack is empty we use the not operator for example in an if statement
+if not browingsession:
+    print("empty")
+else:
+    print("not empty")
+
