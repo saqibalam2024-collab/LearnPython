@@ -113,6 +113,7 @@ print(list(x))
 # with list comprehension we have square brackets that has [comprehension item then for item in list]
 prices = [item[1] for item in items] # it prints all prices because it goes through each item, finds the price which is item 1 then does the iterable item in items
 print(prices)
+# it is better because we don't have colons and loops and messy stuff
 
 
 
