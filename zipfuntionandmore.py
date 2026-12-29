@@ -33,3 +33,10 @@ else:
 # first we need to get deque
 from collections import deque
 queue = deque([])
+# deque is just like a list so we can add things to the bakc using the append funtion just like a list
+queue.append(1)
+queue.append(2)
+queue.append(3)
+# to remove an item from the front we use popleft
+queue.popleft()
+print(queue) # this will print 2 and 3 because we used popleft to remove the first item
