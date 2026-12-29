@@ -6,3 +6,8 @@ list2 = [10,20,30]
 # we can use zip to combine lists
 print(list(zip(list1, list2))) # combines lists into tuples we must convert to list
 # when using the zip function, it automatically puts them inbetween so the first value of l1 goes with the first value of l2 
+
+# we can also pass strings too
+print(list(zip("abc", "123")))
+
+# when we stack something what ever goes in first comes out last and what goes last comes out first just like stacking something in real life
