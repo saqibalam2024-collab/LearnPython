@@ -24,4 +24,4 @@ from array import array
 arr=array('i',[1,2,3])
 arr.append(4)
 print(arr)
-# side note can only have one type of data in an array such as integers
+# side note can only have one type of data in an array such as integers and the type code determines it
