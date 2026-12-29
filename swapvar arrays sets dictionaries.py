@@ -20,3 +20,8 @@ print("y",y)
 # arrays are good when we use large amounts of data that uses a lot of memory we replace lists with this only when we have long list
 # we must first import it
 from array import array
+# the first input in the array funtion is the type code where you can find at this link https://docs.python.org/3/library/array.html Credit: Python docs
+arr=array('i',[1,2,3])
+arr.append(4)
+print(arr)
+# side note can only have one type of data in an array such as integers
