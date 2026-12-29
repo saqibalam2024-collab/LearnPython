@@ -1,4 +1,8 @@
 list1 = [1,2,3]
 list2 = [10,20,30]
 
-[(1,10), (2,20), (3,30)] # this is a tuple and list where tuple is the parenthesis and it has the list and price in a tople
+[(1,10), (2,20), (3,30)] # this is a tuple and list where tuple is the parenthesis and it has the list and price in a tuple
+
+# we can use zip to combine lists
+print(list(zip(list1, list2))) # combines lists into tuples we must convert to list
+# when using the zip function, it automatically puts them inbetween so the first value of l1 goes with the first value of l2 
