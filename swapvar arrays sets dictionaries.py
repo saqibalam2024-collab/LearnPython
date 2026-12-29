@@ -35,3 +35,7 @@ print("sets is",uniques,"and it has no duplicates")
 first = set(numbers)
 second = {1,5}
 print(first|second) # this is a union of sets which combines them in order with no duplicates
+# if we put the & operator we get the intersection which is common items between both sets like which item appears in both sets
+print(first&second)
+# tge - sign does the opposite and shows items only in first set that are not in the secon set
+print(first-second) 
