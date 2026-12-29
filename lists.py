@@ -115,7 +115,3 @@ prices = [item[1] for item in items] # it prints all prices because it goes thro
 print(prices)
 # it is better because we don't have colons and loops and messy stuff
 
-
-
-
-
