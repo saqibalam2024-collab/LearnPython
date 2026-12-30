@@ -46,3 +46,4 @@ print(first^second)
 # we use dictionaries for key-value pairs to map keys to values such as mapping a person to their age
 t = {"a":1} # this puts the key a with value 1 and this is a dictionary
 w = dict(x=1, y=2) # this is also a dictionary just remember that you must pass a keyword argument
+print(t["a"]) # this is giving us the value of a key a in the dictionary t
