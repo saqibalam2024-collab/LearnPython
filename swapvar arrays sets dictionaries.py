@@ -47,3 +47,6 @@ print(first^second)
 t = {"a":1} # this puts the key a with value 1 and this is a dictionary
 w = dict(x=1, y=2) # this is also a dictionary just remember that you must pass a keyword argument
 print(t["a"]) # this is giving us the value of a key a in the dictionary t
+# we can add a new point by having the dictionary name with a new key
+t["b"]=2
+print(t) # this added the key b value 2
