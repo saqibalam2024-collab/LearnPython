@@ -42,3 +42,7 @@ print(first-second)
 # the symmetric difference shows items in either set but not both (we use the ^ operator)
 print(first^second)
 # Side Note: sets do not support indexing so we can't access items by position
+
+# we use dictionaries for key-value pairs to map keys to values such as mapping a person to their age
+t = {"a":1} # this puts the key a with value 1 and this is a dictionary
+w = dict(x=1, y=2) # this is also a dictionary just remember that you must pass a keyword argument
