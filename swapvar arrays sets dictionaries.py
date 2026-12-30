@@ -50,3 +50,6 @@ print(t["a"]) # this is giving us the value of a key a in the dictionary t
 # we can add a new point by having the dictionary name with a new key
 t["b"]=2
 print(t) # this added the key b value 2
+# we can deleate a key
+del t["a"] # the del removes the key
+print(t)
