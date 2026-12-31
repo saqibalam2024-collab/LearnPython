@@ -53,3 +53,10 @@ print(t) # this added the key b value 2
 # we can deleate a key
 del t["a"] # the del removes the key
 print(t)
+values = []
+for x in range(5):
+    values.append(x*2)
+# we can write that code more efficiently in one line
+values = [x*2 for x in range(5)] # this is a list comprehension and what is happening is [expression for item in items or iterable] for each iteration we get the item item in items where items is an iterable and do something with it in an iterable
+# the iterable is range(5) because it goes from 0 to 4 and iterates, the loop variable is x, and the expression is x*2 because we multiply each x by 2
+print(values)
