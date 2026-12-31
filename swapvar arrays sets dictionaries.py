@@ -63,4 +63,9 @@ values = {x: x*2 for x in range(5)} #this is a dict comprehension and a set
 print(values)
 # both sets and dict comprehension use similar syntax which is curly braces but sets us key:value pairs which use the colon and all that is a value under a name like shown in ln 47
 # the x: x*2 means key is x and value is x*2
+values = (x*2 for x in range(10))
+for x in values:
+    print(x)
+# if you have a lot of items like range(1million) it will be slow and memory heavy generator objects are better because they are iterable and in each iteration it gererates one item at a time
+# since we converted the brackets to parentheses it is a generator object now
 
