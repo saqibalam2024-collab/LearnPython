@@ -69,3 +69,9 @@ for x in values:
 # if you have a lot of items like range(1million) it will be slow and memory heavy generator objects are better because they are iterable and in each iteration it gererates one item at a time
 # since we converted the brackets to parentheses it is a generator object now
 
+# unpacking operator
+altnum = [1,2,3]
+print(*altnum) # putting * unpacks the list into just 1 2 3 instead of [1,2,3]
+first2= [1,2]
+second2 = [3]
+combine = [*first2, *second2]
