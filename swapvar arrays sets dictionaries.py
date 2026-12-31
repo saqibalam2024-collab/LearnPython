@@ -61,4 +61,5 @@ values = [x*2 for x in range(5)] # this is a list comprehension and what is happ
 # the iterable is range(5) because it goes from 0 to 4 and iterates, the loop variable is x, and the expression is x*2 because we multiply each x by 2
 values = {x: x*2 for x in range(5)} #this is a dict comprehension and a set
 print(values)
+# both sets and dict comprehension use similar syntax which is curly braces but sets us key:value pairs which use the colon and all that is a value under a name like shown in ln 47
 
