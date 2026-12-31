@@ -75,3 +75,4 @@ print(*altnum) # putting * unpacks the list into just 1 2 3 instead of [1,2,3]
 first2= [1,2]
 second2 = [3]
 combine = [*first2, *second2]
+# to combine dictionaries we use ** or 2 asterisks
