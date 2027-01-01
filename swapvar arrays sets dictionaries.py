@@ -76,3 +76,7 @@ first2= [1,2]
 second2 = [3]
 combine = [*first2, *second2]
 # to combine dictionaries we use ** or 2 asterisks
+
+
+
+# GO TO FILE QUESTION1.PY FOR THE FIRST EXERCISE
