@@ -17,4 +17,5 @@ print(counts)
 # there is a better way to print it
 from pprint import pprint
 pprint(counts,)# this is a nicer print and puts each key on a new line instead of one line like the old one
-print(sorted(counts.items(), key=lambda kv: kv[1], reverse=True)) # this sorts by value so we get the most used items from top to bottom
+most_common = max(counts.items(), key=lambda item: item[1])
+print(f"({most_common[0]},{most_common[1]})")
