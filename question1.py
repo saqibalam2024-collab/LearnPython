@@ -15,3 +15,4 @@ print(counts)
 # there is a better way to print it
 from pprint import pprint
 pprint(counts,)# this is a nicer print and puts each key on a new line instead of one line like the old one
+print(sorted(counts.items(),key = lambda kv: kv[1])) # this sorts by value so we get the most used items
